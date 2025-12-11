@@ -1,0 +1,208 @@
+{
+  "tiger_reserves": [
+    {
+      "title": "Jim Corbett Tiger Reserve",
+      "state": "Uttarakhand"
+    },
+    {
+      "title": "Bandhavgarh Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Ranthambore Tiger Reserve",
+      "state": "Rajasthan"
+    },
+    {
+      "title": "Sundarbans Tiger Reserve",
+      "state": "West Bengal"
+    },
+    {
+      "title": "Kanha Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Pench Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Tadoba-Andhari Tiger Reserve",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Periyar Tiger Reserve",
+      "state": "Kerala"
+    },
+    {
+      "title": "Dudhwa Tiger Reserve",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "title": "Bandipur Tiger Reserve",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Nagarhole (Rajiv Gandhi) Tiger Reserve",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Anamalai (Indira Gandhi) Tiger Reserve",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Mudumalai Tiger Reserve",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Parambikulam Tiger Reserve",
+      "state": "Kerala"
+    },
+    {
+      "title": "Sariska Tiger Reserve",
+      "state": "Rajasthan"
+    },
+    {
+      "title": "Panna Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Satpura Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Melghat Tiger Reserve",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Bhadra Tiger Reserve",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Kalakad-Mundanthurai Tiger Reserve",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Indravati Tiger Reserve",
+      "state": "Chhattisgarh"
+    },
+    {
+      "title": "Sanjay-Dubri Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Valmiki Tiger Reserve",
+      "state": "Bihar"
+    },
+    {
+      "title": "Pakke Tiger Reserve",
+      "state": "Arunachal Pradesh"
+    },
+    {
+      "title": "Namdapha Tiger Reserve",
+      "state": "Arunachal Pradesh"
+    },
+    {
+      "title": "Manas Tiger Reserve",
+      "state": "Assam"
+    },
+    {
+      "title": "Orang Tiger Reserve",
+      "state": "Assam"
+    },
+    {
+      "title": "Nameri Tiger Reserve",
+      "state": "Assam"
+    },
+    {
+      "title": "Kaziranga Tiger Reserve",
+      "state": "Assam"
+    },
+    {
+      "title": "Similipal Tiger Reserve",
+      "state": "Odisha"
+    },
+    {
+      "title": "Satkosia Tiger Reserve",
+      "state": "Odisha"
+    },
+    {
+      "title": "Udanti-Sitanadi Tiger Reserve",
+      "state": "Chhattisgarh"
+    },
+    {
+      "title": "Achanakmar Tiger Reserve",
+      "state": "Chhattisgarh"
+    },
+    {
+      "title": "Bor Tiger Reserve",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Navegaon-Nagzira Tiger Reserve",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Sahyadri Tiger Reserve",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Kawal Tiger Reserve",
+      "state": "Telangana"
+    },
+    {
+      "title": "Amrabad Tiger Reserve",
+      "state": "Telangana"
+    },
+    {
+      "title": "Palamau Tiger Reserve",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Dampa Tiger Reserve",
+      "state": "Mizoram"
+    },
+    {
+      "title": "Buxa Tiger Reserve",
+      "state": "West Bengal"
+    },
+    {
+      "title": "Neora Valley Tiger Reserve",
+      "state": "West Bengal"
+    },
+    {
+      "title": "Rajaji Tiger Reserve",
+      "state": "Uttarakhand"
+    },
+    {
+      "title": "Pilibhit Tiger Reserve",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "title": "Nauradehi Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Guru Ghasidas Tiger Reserve",
+      "state": "Chhattisgarh"
+    },
+    {
+      "title": "Srivilliputhur-Megamalai Tiger Reserve",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Rukhad Tiger Reserve",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Kawal-Kodangal Tiger Reserve",
+      "state": "Telangana"
+    },
+    {
+      "title": "Rajaji-Corbett Extension Tiger Reserve",
+      "state": "Uttarakhand"
+    },
+    {
+      "title": "Raimona Tiger Reserve",
+      "state": "Assam"
+    }
+  ]
+}

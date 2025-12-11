@@ -1,0 +1,105 @@
+{
+  "maths_formula": {
+    "Algebra": [
+      { "formula": "(a + b)^2", "expression": "a^2 + 2ab + b^2" },
+      { "formula": "(a - b)^2", "expression": "a^2 - 2ab + b^2" },
+      { "formula": "a^2 - b^2", "expression": "(a - b)(a + b)" },
+      { "formula": "(a + b + c)^2", "expression": "a^2 + b^2 + c^2 + 2ab + 2bc + 2ca" },
+      { "formula": "(a + b)^3", "expression": "a^3 + 3a^2b + 3ab^2 + b^3" },
+      { "formula": "(a - b)^3", "expression": "a^3 - 3a^2b + 3ab^2 - b^3" },
+      { "formula": "a^3 + b^3", "expression": "(a + b)(a^2 - ab + b^2)" },
+      { "formula": "a^3 - b^3", "expression": "(a - b)(a^2 + ab + b^2)" },
+      { "formula": "x^2 - (a + b)x + ab = 0", "expression": "Quadratic equation" },
+      { "formula": "ax^2 + bx + c = 0", "expression": "Quadratic equation: x = [-b ± √(b^2-4ac)]/(2a)" },
+      { "formula": "an = a1 + (n-1)d", "expression": "nth term of an AP" },
+      { "formula": "Sn = n/2 [2a + (n-1)d]", "expression": "Sum of n terms of AP" }
+    ],
+    "Linear Equations": [
+      { "formula": "ax + b = 0", "expression": "Simple linear equation in one variable" },
+      { "formula": "ax + by + c = 0", "expression": "Standard form of linear equation in two variables" }
+    ],
+    "Geometry": [
+      { "formula": "Area of Triangle", "expression": "(1/2) × base × height" },
+      { "formula": "Area of Circle", "expression": "π × r^2" },
+      { "formula": "Circumference of Circle", "expression": "2 × π × r" },
+      { "formula": "Area of Rectangle", "expression": "length × breadth" },
+      { "formula": "Area of Square", "expression": "side^2" },
+      { "formula": "Area of Parallelogram", "expression": "base × height" },
+      { "formula": "Area of Trapezium", "expression": "1/2 × (sum of parallel sides) × height" },
+      { "formula": "Heron's Formula", "expression": "√[s(s-a)(s-b)(s-c)], where s=(a+b+c)/2" },
+      { "formula": "Pythagoras Theorem", "expression": "a^2 + b^2 = c^2" }
+    ],
+    "Mensuration": [
+      { "formula": "Volume of Cube", "expression": "a^3" },
+      { "formula": "Surface Area of Cube", "expression": "6 × a^2" },
+      { "formula": "Volume of Cuboid", "expression": "l × b × h" },
+      { "formula": "Surface Area of Cuboid", "expression": "2(lb + bh + hl)" },
+      { "formula": "Volume of Cylinder", "expression": "π × r^2 × h" },
+      { "formula": "Surface Area of Cylinder", "expression": "2πrh + 2πr^2" },
+      { "formula": "Volume of Cone", "expression": "(1/3)πr^2h" },
+      { "formula": "Surface Area of Cone", "expression": "πr(l + r)" },
+      { "formula": "Volume of Sphere", "expression": "(4/3)πr^3" },
+      { "formula": "Surface Area of Sphere", "expression": "4πr^2" }
+    ],
+    "Trigonometry": [
+      { "formula": "sin^2 x + cos^2 x", "expression": "1" },
+      { "formula": "tan x", "expression": "sin x / cos x" },
+      { "formula": "sin(a ± b)", "expression": "sin a cos b ± cos a sin b" },
+      { "formula": "cos(a ± b)", "expression": "cos a cos b ∓ sin a sin b" },
+      { "formula": "tan(a ± b)", "expression": "(tan a ± tan b) / (1 ∓ tan a tan b)" },
+      { "formula": "sin 2x", "expression": "2 sin x cos x" },
+      { "formula": "cos 2x", "expression": "cos^2 x - sin^2 x" },
+      { "formula": "tan 2x", "expression": "2 tan x / (1 - tan^2 x)" },
+      { "formula": "law of sines", "expression": "a/sinA = b/sinB = c/sinC" },
+      { "formula": "law of cosines", "expression": "c^2 = a^2 + b^2 - 2ab cos C" }
+    ],
+    "Statistics & Probability": [
+      { "formula": "Mean", "expression": "(Sum of observations) / (Number of observations)" },
+      { "formula": "Median", "expression": "Middle value when arranged in order" },
+      { "formula": "Mode", "expression": "Most frequent value in a dataset" },
+      { "formula": "Variance", "expression": "Mean of squares - (Square of mean)" },
+      { "formula": "Standard Deviation", "expression": "√Variance" },
+      { "formula": "Probability", "expression": "Favorable outcomes / Total outcomes" }
+    ],
+    "Set Theory": [
+      { "formula": "n(A ∪ B)", "expression": "n(A) + n(B) - n(A ∩ B)" },
+      { "formula": "n(A ∩ B)", "expression": "n(A) + n(B) - n(A ∪ B)" }
+    ],
+    "Coordinate Geometry": [
+      { "formula": "Slope of line", "expression": "m = (y2 - y1) / (x2 - x1)" },
+      { "formula": "Distance between (x1, y1) and (x2, y2)", "expression": "√[(x2 - x1)^2 + (y2 - y1)^2]" },
+      { "formula": "Midpoint", "expression": "((x1 + x2)/2, (y1 + y2)/2)" },
+      { "formula": "Equation of line", "expression": "y = mx + c" },
+      { "formula": "Area of triangle from coordinates", "expression": "1/2 | x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2) |" }
+    ],
+    "Number System/Arithmetic": [
+      { "formula": "HCF (a, b)", "expression": "Largest number that divides both a and b" },
+      { "formula": "LCM (a, b)", "expression": "Smallest number divisible by both a and b" },
+      { "formula": "Sum of n natural numbers", "expression": "n(n+1)/2" },
+      { "formula": "Sum of n odd numbers", "expression": "n^2" },
+      { "formula": "Sum of n even numbers", "expression": "n(n+1)" },
+      { "formula": "Simple Interest", "expression": "(P × R × T) / 100" },
+      { "formula": "Compound Interest (annual)", "expression": "P(1 + R/100)^T" }
+    ],
+    "Percentages, Ratios, Profit & Loss": [
+      { "formula": "Percentage", "expression": "(Value / Total) × 100" },
+      { "formula": "Profit %", "expression": "[(Profit) / Cost Price] × 100" },
+      { "formula": "Loss %", "expression": "[(Loss) / Cost Price] × 100" },
+      { "formula": "Discount %", "expression": "[(Marked Price - Selling Price) / Marked Price] × 100" },
+      { "formula": "Ratio", "expression": "a : b = a / b" },
+      { "formula": "Average", "expression": "Sum of values / Number of values" }
+    ],
+    "Maths Tricks": [
+      { "formula": "Multiplying by 11 (2-digit)", "expression": "Add the two digits and place in middle: eg. 25×11= (2+5)=7 → 275" },
+      { "formula": "Multiply by 999", "expression": "Subtract 1 from number; write result, then subtract each digit from 9" },
+      { "formula": "Criss-Cross Multiplication (2-digit)", "expression": "For 23×14: (2*1) | (2*4)+(3*1) | (3*4) = 2|11|12" },
+      { "formula": "Quick Squares (ending in 5)", "expression": "If number is x5, result is x×(x+1) and append 25; e.g., 35^2=3×4=12, answer is 1225" },
+      { "formula": "Divisibility by 3 or 9", "expression": "If sum of digits divisible by 3/9, so is the number" },
+      { "formula": "Sum of 1 to n (fast)", "expression": "n(n+1)/2, e.g. sum 1 to 50 = 50×51/2 = 1275" },
+      { "formula": "Average of n natural numbers", "expression": "(n+1)/2" },
+      { "formula": "Mean Proportion", "expression": "Between a and b = √(a×b)" },
+      { "formula": "Time and Work: Joint work", "expression": "If A does in x, B in y: together in (xy)/(x+y)" },
+      { "formula": "Successive Percent Changes", "expression": "If a% up and b% down: Net = a + b + (ab/100)" }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "power_plants": [
+    {
+      "name": "Vindhyachal Thermal Power Station",
+      "location": "Singrauli, Madhya Pradesh",
+      "capacity_MW": 4760,
+      "type": "Thermal"
+    },
+    {
+      "name": "Mundra Thermal Power Station",
+      "location": "Mundra, Gujarat",
+      "capacity_MW": 4620,
+      "type": "Thermal"
+    },
+    {
+      "name": "Sipat Thermal Power Station",
+      "location": "Sipat, Chhattisgarh",
+      "capacity_MW": 2980,
+      "type": "Thermal"
+    },
+    {
+      "name": "Tata Mundra Ultra Mega Power Plant",
+      "location": "Mundra, Gujarat",
+      "capacity_MW": 4000,
+      "type": "Thermal"
+    },
+    {
+      "name": "Rihand Thermal Power Station",
+      "location": "Sonbhadra, Uttar Pradesh",
+      "capacity_MW": 3000,
+      "type": "Thermal"
+    },
+    {
+      "name": "Neyveli Thermal Power Station",
+      "location": "Neyveli, Tamil Nadu",
+      "capacity_MW": 2770,
+      "type": "Thermal"
+    },
+    {
+      "name": "Kahalgaon Thermal Power Station",
+      "location": "Kahalgaon, Bihar",
+      "capacity_MW": 2340,
+      "type": "Thermal"
+    },
+    {
+      "name": "Talcher Thermal Power Station",
+      "location": "Talcher, Odisha",
+      "capacity_MW": 3000,
+      "type": "Thermal"
+    },
+    {
+      "name": "Koldam Hydroelectric Power Station",
+      "location": "Himachal Pradesh",
+      "capacity_MW": 800,
+      "type": "Hydro"
+    },
+    {
+      "name": "Bhakra Nangal Dam",
+      "location": "Himachal Pradesh, Punjab",
+      "capacity_MW": 1325,
+      "type": "Hydro"
+    },
+    {
+      "name": "Nagarjuna Sagar Dam",
+      "location": "Telangana and Andhra Pradesh",
+      "capacity_MW": 815,
+      "type": "Hydro"
+    },
+    {
+      "name": "Tehri Dam",
+      "location": "Uttarakhand",
+      "capacity_MW": 1000,
+      "type": "Hydro"
+    },
+    {
+      "name": "Srisailam Hydroelectric Power Station",
+      "location": "Andhra Pradesh",
+      "capacity_MW": 1670,
+      "type": "Hydro"
+    },
+    {
+      "name": "Aurangabad Solar Power Plant",
+      "location": "Aurangabad, Maharashtra",
+      "capacity_MW": 150,
+      "type": "Solar"
+    },
+    {
+      "name": "Rewa Ultra Mega Solar Park",
+      "location": "Rewa, Madhya Pradesh",
+      "capacity_MW": 750,
+      "type": "Solar"
+    },
+    {
+      "name": "Kameng Hydroelectric Project",
+      "location": "Arunachal Pradesh",
+      "capacity_MW": 600,
+      "type": "Hydro"
+    },
+    {
+      "name": "Jaisamand Hydroelectric Power Station",
+      "location": "Rajasthan",
+      "capacity_MW": 150,
+      "type": "Hydro"
+    },
+    {
+      "name": "Baramati Solar Power Plant",
+      "location": "Baramati, Maharashtra",
+      "capacity_MW": 110,
+      "type": "Solar"
+    },
+    {
+      "name": "Kadana Hydroelectric Power Station",
+      "location": "Gujarat",
+      "capacity_MW": 240,
+      "type": "Hydro"
+    },
+    {
+      "name": "Tarapur Atomic Power Station",
+      "location": "Maharashtra",
+      "capacity_MW": 1400,
+      "type": "Nuclear"
+    },
+    {
+      "name": "Rajasthan Atomic Power Station",
+      "location": "Rajasthan",
+      "capacity_MW": 1180,
+      "type": "Nuclear"
+    },
+    {
+      "name": "Kakrapar Atomic Power Station",
+      "location": "Gujarat",
+      "capacity_MW": 880,
+      "type": "Nuclear"
+    },
+    {
+      "name": "Madras Atomic Power Station",
+      "location": "Tamil Nadu",
+      "capacity_MW": 440,
+      "type": "Nuclear"
+    },
+    {
+      "name": "Narora Atomic Power Station",
+      "location": "Uttar Pradesh",
+      "capacity_MW": 440,
+      "type": "Nuclear"
+    },
+    {
+      "name": "Kaiga Atomic Power Station",
+      "location": "Karnataka",
+      "capacity_MW": 880,
+      "type": "Nuclear"
+    }
+  ]
+}

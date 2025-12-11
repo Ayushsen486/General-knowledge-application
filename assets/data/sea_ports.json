@@ -1,0 +1,34 @@
+{
+  "ports": [
+    { "title": "Kandla (Deendayal Port)", "state": "Gujarat" },
+    { "title": "Mundra Port", "state": "Gujarat" },
+    { "title": "Pipavav Port", "state": "Gujarat" },
+    { "title": "Hazira Port", "state": "Gujarat" },
+    { "title": "Mumbai Port", "state": "Maharashtra" },
+    { "title": "Jawaharlal Nehru Port (Nhava Sheva)", "state": "Maharashtra" },
+    { "title": "Marmagao Port", "state": "Goa" },
+    { "title": "New Mangalore Port", "state": "Karnataka" },
+    { "title": "Cochin Port", "state": "Kerala" },
+    { "title": "Chennai Port", "state": "Tamil Nadu" },
+    { "title": "Ennore (Kamarajar Port)", "state": "Tamil Nadu" },
+    { "title": "Tuticorin (V.O. Chidambaranar Port)", "state": "Tamil Nadu" },
+    { "title": "Visakhapatnam Port", "state": "Andhra Pradesh" },
+    { "title": "Paradip Port", "state": "Odisha" },
+    { "title": "Kolkata Port (Syama Prasad Mookerjee Port)", "state": "West Bengal" },
+    { "title": "Haldia Dock Complex", "state": "West Bengal" },
+    { "title": "Port Blair", "state": "Andaman & Nicobar Islands" },
+
+    { "title": "Dhamra Port", "state": "Odisha" },
+    { "title": "Gangavaram Port", "state": "Andhra Pradesh" },
+    { "title": "Krishnapatnam Port", "state": "Andhra Pradesh" },
+    { "title": "Vadhavan Port (under construction)", "state": "Maharashtra" },
+    { "title": "Jaigarh Port", "state": "Maharashtra" },
+    { "title": "Redi Port", "state": "Maharashtra" },
+    { "title": "Vijayadurg Port", "state": "Maharashtra" },
+    { "title": "Kushbhadra Port (proposed)", "state": "Odisha" },
+    { "title": "Gopalpur Port", "state": "Odisha" },
+    { "title": "Baliapatna Port (proposed)", "state": "Odisha" },
+    { "title": "Machilipatnam Port", "state": "Andhra Pradesh" },
+    { "title": "Kakinada Port", "state": "Andhra Pradesh" }
+  ]
+}

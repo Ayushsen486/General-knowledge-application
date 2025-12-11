@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "name": "Agra Fort",
+    "year_inscribed": 1983,
+    "category": "Cultural",
+    "states": ["Uttar Pradesh"]
+  },
+  {
+    "id": 2,
+    "name": "Ajanta Caves",
+    "year_inscribed": 1983,
+    "category": "Cultural",
+    "states": ["Maharashtra"]
+  },
+  {
+    "id": 3,
+    "name": "Ellora Caves",
+    "year_inscribed": 1983,
+    "category": "Cultural",
+    "states": ["Maharashtra"]
+  },
+  {
+    "id": 4,
+    "name": "Taj Mahal",
+    "year_inscribed": 1983,
+    "category": "Cultural",
+    "states": ["Uttar Pradesh"]
+  },
+  {
+    "id": 5,
+    "name": "Sun Temple, Konârak",
+    "year_inscribed": 1984,
+    "category": "Cultural",
+    "states": ["Odisha"]
+  },
+  {
+    "id": 6,
+    "name": "Group of Monuments at Mahabalipuram",
+    "year_inscribed": 1984,
+    "category": "Cultural",
+    "states": ["Tamil Nadu"]
+  },
+  {
+    "id": 7,
+    "name": "Kaziranga National Park",
+    "year_inscribed": 1985,
+    "category": "Natural",
+    "states": ["Assam"]
+  },
+  {
+    "id": 8,
+    "name": "Keoladeo National Park",
+    "year_inscribed": 1985,
+    "category": "Natural",
+    "states": ["Rajasthan"]
+  },
+  {
+    "id": 9,
+    "name": "Manas Wildlife Sanctuary",
+    "year_inscribed": 1985,
+    "category": "Natural",
+    "states": ["Assam"]
+  },
+  {
+    "id": 10,
+    "name": "Historical Monuments at Hampi (Group of Monuments at Hampi)",
+    "year_inscribed": 1986,
+    "category": "Cultural",
+    "states": ["Karnataka"]
+  },
+  {
+    "id": 11,
+    "name": "Khajuraho Group of Monuments",
+    "year_inscribed": 1986,
+    "category": "Cultural",
+    "states": ["Madhya Pradesh"]
+  },
+  {
+    "id": 12,
+    "name": "Fatehpur Sikri",
+    "year_inscribed": 1986,
+    "category": "Cultural",
+    "states": ["Uttar Pradesh"]
+  },
+  {
+    "id": 13,
+    "name": "Group of Monuments at Pattadakal",
+    "year_inscribed": 1987,
+    "category": "Cultural",
+    "states": ["Karnataka"]
+  },
+  {
+    "id": 14,
+    "name": "Elephanta Caves",
+    "year_inscribed": 1987,
+    "category": "Cultural",
+    "states": ["Maharashtra"]
+  },
+  {
+    "id": 15,
+    "name": "Churches and Convents of Goa",
+    "year_inscribed": 1986,
+    "category": "Cultural",
+    "states": ["Goa"]
+  },
+  {
+    "id": 16,
+    "name": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus), Mumbai",
+    "year_inscribed": 2004,
+    "category": "Cultural",
+    "states": ["Maharashtra"]
+  },
+  {
+    "id": 17,
+    "name": "Champaner-Pavagadh Archaeological Park",
+    "year_inscribed": 2004,
+    "category": "Cultural",
+    "states": ["Gujarat"]
+  },
+  {
+    "id": 18,
+    "name": "Buddhist Monuments at Sanchi",
+    "year_inscribed": 1989,
+    "category": "Cultural",
+    "states": ["Madhya Pradesh"]
+  },
+  {
+    "id": 19,
+    "name": "Historic City of Ahmadabad",
+    "year_inscribed": 2017,
+    "category": "Cultural",
+    "states": ["Gujarat"]
+  },
+  {
+    "id": 20,
+    "name": "Jaipur City, Rajasthan",
+    "year_inscribed": 2019,
+    "category": "Cultural",
+    "states": ["Rajasthan"]
+  },
+  {
+    "id": 21,
+    "name": "Archaeological Site of Nalanda Mahavihara, at Nalanda",
+    "year_inscribed": 2016,
+    "category": "Cultural",
+    "states": ["Bihar"]
+  },
+  {
+    "id": 22,
+    "name": "Great Himalayan National Park",
+    "year_inscribed": 2014,
+    "category": "Natural",
+    "states": ["Himachal Pradesh"]
+  },
+  {
+    "id": 23,
+    "name": "Western Ghats",
+    "year_inscribed": 2012,
+    "category": "Natural",
+    "states": ["Maharashtra", "Goa", "Karnataka", "Tamil Nadu", "Kerala"]
+  },
+  {
+    "id": 24,
+    "name": "Sunderbans National Park",
+    "year_inscribed": 1987,
+    "category": "Natural",
+    "states": ["West Bengal"]
+  },
+  {
+    "id": 25,
+    "name": "Nanda Devi and Valley of Flowers National Parks",
+    "year_inscribed": 1988,
+    "category": "Natural",
+    "states": ["Uttarakhand"]
+  },
+  {
+    "id": 26,
+    "name": "Maratha Military Landscapes of India",
+    "year_inscribed": 2025,
+    "category": "Cultural",
+    "states": ["Maharashtra", "Tamil Nadu"]
+  },
+  {
+    "id": 27,
+    "name": "Moidams – The Mound-Burial System of the Ahom Dynasty",
+    "year_inscribed": 2024,
+    "category": "Cultural",
+    "states": ["Assam"]
+  },
+  {
+    "id": 28,
+    "name": "Santiniketan (Mind and Nature — Rabindranath Tagore UNESCO Heritage Campus)",
+    "year_inscribed": 2023,
+    "category": "Cultural",
+    "states": ["West Bengal"]
+  },
+  {
+    "id": 29,
+    "name": "Sacred Ensembles of the Hoysala",
+    "year_inscribed": 2023,
+    "category": "Cultural",
+    "states": ["Karnataka"]
+  },
+  {
+    "id": 30,
+    "name": "Khangchendzonga National Park",
+    "year_inscribed": 2016,
+    "category": "Mixed",
+    "states": ["Sikkim"]
+  },
+  {
+    "id": 31,
+    "name": "Rock Shelters of Bhimbetka",
+    "year_inscribed": 2003,
+    "category": "Cultural",
+    "states": ["Madhya Pradesh"]
+  },
+  {
+    "id": 32,
+    "name": "Hill Forts of Rajasthan",
+    "year_inscribed": 2013,
+    "category": "Cultural",
+    "states": ["Rajasthan"]
+  },
+  {
+    "id": 33,
+    "name": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat",
+    "year_inscribed": 2014,
+    "category": "Cultural",
+    "states": ["Gujarat"]
+  },
+  {
+    "id": 34,
+    "name": "Archaeological Site of Dholavira: A Harappan City",
+    "year_inscribed": 2021,
+    "category": "Cultural",
+    "states": ["Gujarat"]
+  },
+  {
+    "id": 35,
+    "name": "Kakatiya Rudreshwara (Ramappa) Temple, Telangana",
+    "year_inscribed": 2021,
+    "category": "Cultural",
+    "states": ["Telangana"]
+  },
+  {
+    "id": 36,
+    "name": "Humayun's Tomb, Delhi",
+    "year_inscribed": 1993,
+    "category": "Cultural",
+    "states": ["Delhi"]
+  },
+  {
+    "id": 37,
+    "name": "Qutb Minar and its Monuments, Delhi",
+    "year_inscribed": 1993,
+    "category": "Cultural",
+    "states": ["Delhi"]
+  },
+  {
+    "id": 38,
+    "name": "Mountain Railways of India",
+    "year_inscribed": 1999,
+    "category": "Cultural",
+    "states": ["West Bengal", "Himachal Pradesh", "Tamil Nadu"]
+  },
+  {
+    "id": 39,
+    "name": "The Victorian Gothic and Art Deco Ensembles of Mumbai",
+    "year_inscribed": 2018,
+    "category": "Cultural",
+    "states": ["Maharashtra"]
+  },
+  {
+    "id": 40,
+    "name": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement",
+    "year_inscribed": 2016,
+    "category": "Cultural",
+    "states": ["Chandigarh"]
+  },
+  {
+    "id": 41,
+    "name": "Darmasala (Jantar Mantar, Jaipur)",
+    "year_inscribed": 2010,
+    "category": "Cultural",
+    "states": ["Rajasthan"]
+  },
+  {
+    "id": 42,
+    "name": "Red Fort Complex",
+    "year_inscribed": 2007,
+    "category": "Cultural",
+    "states": ["Delhi"]
+  }
+]

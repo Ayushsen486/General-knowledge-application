@@ -1,0 +1,33 @@
+{
+  "dances": [
+
+    { "state": "Assam", "title": "Bihu, Bagurumba, Bichhua, Maharas, Kaligopal, Jhumur" },
+    { "state": "Bihar", "title": "Bidesia, Jat-Jatin, Sama-Chakwa, Bakho-Bakhain, Panwariya" },
+    { "state": "Chhattisgarh", "title": "Panthi, Raut Nacha, Gaur Maria, Pandwani, Karma, Jhumar" },
+    { "state": "Goa", "title": "Fugdi, Dhalo, Kunbi, Dhangar, Tarangamel, Ghode Modni" },
+    { "state": "Gujarat", "title": "Garba, Dandiya Raas, Bhavai, Tippani" },
+    { "state": "Haryana", "title": "Phag, Dhamal, Jhumar, Daph, Loor" },
+    { "state": "Himachal Pradesh", "title": "Nati, Kinnauri, Jhora, Chham" },
+    { "state": "Jharkhand", "title": "Chhau, Paika, Karma, Jhumar, Domkach" },
+    { "state": "Karnataka", "title": "Yakshagana, Dollu Kunitha, Veeragase, Karga, Suggi Kunita" },
+    { "state": "Kerala", "title": "Kathakali, Mohiniyattam, Theyyam, Ottamthullal, Thiruvathirakali (Kaikottikali)" },
+    { "state": "Madhya Pradesh", "title": "Jawara, Matki, Grida, Tertali, Maanch" },
+    { "state": "Maharashtra", "title": "Lavani, Tamasha, Koli, Lezim, Povada" },
+    { "state": "Manipur", "title": "Ras Leela, Thang Ta, Lai Haraoba, Pung Cholom" },
+    { "state": "Meghalaya", "title": "Shad Suk Mynsiem, Nongkrem Dance, Laho Dance" },
+    { "state": "Mizoram", "title": "Cheraw (Bamboo Dance), Khuallam, Chailam" },
+    { "state": "Nagaland", "title": "Chang Lo, Zeliang, Bamboo Dance" },
+    { "state": "Odisha", "title": "Odissi, Gotipua, Ghumura, Sambalpuri (Dalkhai)" },
+    { "state": "Punjab", "title": "Bhangra, Giddha, Sammi" },
+    { "state": "Rajasthan", "title": "Ghoomar, Kalbelia, Chari Dance, Bhavai" },
+    { "state": "Sikkim", "title": "Mask Dance, Singhi Chham (Snow Lion Dance), Maruni" },
+    { "state": "Tamil Nadu", "title": "Bharatanatyam, Karagattam, Kummi, Kavadi, Oyilattam" },
+    { "state": "Telangana", "title": "Perini Sivatandavam, Lambadi, Bonalu Dance" },
+    { "state": "Tripura", "title": "Hojagiri" },
+    { "state": "Uttar Pradesh", "title": "Kathak, Raslila, Nautanki, Kajri Dance" },
+    { "state": "Uttarakhand", "title": "Chholiya, Garhwali Dance (Jhora/Chhalia), Jhumeila" },
+    { "state": "West Bengal", "title": "Gaudiya Nritya, Chhau (Purulia), Baul, Gambhira" },
+    { "state": "Andhra Pradesh", "title": "Kuchipudi, Burrakatha, Vilasini Natyam, Andhra Natyam, Bhamakalpam, Veeranatyam, Dappu, Tappeta Gullu, Dhimsa, Kolattam, Butta Bommalu" },
+    { "state": "Arunachal Pradesh", "title": "Ponung, Wancho Dance, Buiya, Chalo, Pasi Kongki, Popir, Bardo Chham" }
+  ]
+}

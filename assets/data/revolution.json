@@ -1,0 +1,16 @@
+{
+  "revolutions": [
+    { "title": "Green Revolution", "field": "Agriculture (Food Grain Production)" },
+    { "title": "White Revolution", "field": "Milk Production" },
+    { "title": "Blue Revolution", "field": "Fish Production" },
+    { "title": "Yellow Revolution", "field": "Oil Seeds" },
+    { "title": "Golden Revolution", "field": "Horticulture, Honey" },
+    { "title": "Silver Revolution", "field": "Eggs and Poultry" },
+    { "title": "Pink Revolution", "field": "Onions, Prawns, Pharmaceuticals" },
+    { "title": "Brown Revolution", "field": "Leather, Cocoa" },
+    { "title": "Black Revolution", "field": "Petroleum" },
+    { "title": "Grey Revolution", "field": "Fertilizers" },
+    { "title": "Round Revolution", "field": "Potato" },
+    { "title": "Red Revolution", "field": "Meat, Tomato" }
+  ]
+}

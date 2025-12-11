@@ -1,0 +1,39 @@
+{
+  "national_highways": [
+    {"number": 1, "start": "Delhi", "end": "Attari", "length_km": 500},
+    {"number": 2, "start": "Delhi", "end": "Kolkata", "length_km": 1500},
+    {"number": 3, "start": "Agra", "end": "Mumbai", "length_km": 1200},
+    {"number": 4, "start": "Mumbai", "end": "Chennai", "length_km": 1300},
+    {"number": 5, "start": "Chennai", "end": "Kolkata", "length_km": 1600},
+    {"number": 6, "start": "Hajira", "end": "Kolkata", "length_km": 1800},
+    {"number": 7, "start": "Varanasi", "end": "Kanyakumari", "length_km": 2000},
+    {"number": 8, "start": "Delhi", "end": "Mumbai", "length_km": 1400},
+    {"number": 9, "start": "Mumbai", "end": "Vijayawada", "length_km": 1250},
+    {"number": 10, "start": "Delhi", "end": "Fazilka", "length_km": 600},
+
+    {"number": 44, "start": "Srinagar", "end": "Kanyakumari", "length_km": 4070, "description": "North-South Corridor (UPSC/SSC)"},
+    {"number": 27, "start": "Silchar", "end": "Porbandar", "length_km": 3110, "description": "East-West Corridor (UPSC/SSC)"},
+    {"number": 19, "start": "Delhi", "end": "Kolkata", "length_km": 1500, "description": "Golden Quadrilateral (UPSC/SSC)"},
+    {"number": 16, "start": "Chennai", "end": "Kolkata", "length_km": 1600, "description": "Golden Quadrilateral (UPSC/SSC)"},
+    {"number": 48, "start": "Delhi", "end": "Chennai", "length_km": 2807, "description": "Golden Quadrilateral (UPSC/SSC)"},
+
+    {"number": 66, "start": "Panvel (Mumbai)", "end": "Kanyakumari", "length_km": 1622, "description": "Coastal Highway (SSC/UPSC)"},
+    {"number": 52, "start": "Sangrur", "end": "Ankola", "length_km": 2317, "description": "Longest after NH44 (UPSC)"},
+    {"number": 47, "start": "Porbandar", "end": "Nagpur", "length_km": 1080, "description": "Gujarat-Maharashtra (SSC)"},
+    {"number": 30, "start": "Sitarganj", "end": "Ibrahimpatnam", "length_km": 2040, "description": "Uttarakhand-AP (UPSC)"},
+    {"number": 28, "start": "Lucknow", "end": "Barauni", "length_km": 570, "description": "UP-Bihar (SSC)"},
+    {"number": 24, "start": "Sitarganj", "end": "Lucknow", "length_km": 350, "description": "NH24 extension (UPPSC)"},
+
+    {"number": 1, "start": "Jammu", "end": "Baramulla", "length_km": 250, "description": "J&K Highway (UPSC/SSC)"},
+    {"number": 144, "start": "Leh", "end": "Manali", "length_km": 428, "description": "Strategic highway (Defence/UPSC)"},
+    {"number": 3, "start": "Agra", "end": "Mumbai via Gwalior", "length_km": 1161, "description": "Historical route (SSC)"},
+    {"number": 22, "start": "Ambala", "end": "Shipki La", "length_km": 459, "description": "Himachal-China border (UPSC)"},
+    {"number": 58, "start": "Badrinath", "end": "Ghaziabad", "length_km": 538, "description": "Pilgrimage route (SSC)"},
+
+    {"number": 13, "start": "Sholapur", "end": "Mangalore", "length_km": 691, "description": "Karnataka-Kerala (KPSC)"},
+    {"number": 17, "start": "Panvel", "end": "Edapally", "length_km": 1269, "description": "Mumbai-Kerala (SSC)"},
+    {"number": 49, "start": "Kochi", "end": "Dhanushkodi", "length_km": 440, "description": "Kerala-Tamil Nadu coast (UPSC)"},
+    {"number": 75, "start": "Bantwal", "end": "Vellore", "length_km": 533, "description": "Karnataka-TN (SSC)"},
+    {"number": 136, "start": "Ahmedabad", "end": "Kolkata", "length_km": 1500, "description": "Gujarat-WB (UPSC)"}
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "rivers": [
+    {
+      "title": "Ganga",
+      "length": "2525 km",
+      "states": ["Uttarakhand, UP, Bihar, Jharkhand, West Bengal"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Yamuna",
+      "length": "1376 km",
+      "states": ["Uttarakhand, Haryana, UP, Delhi"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Brahmaputra",
+      "length": "2900 km",
+      "states": ["Arunachal Pradesh, Assam"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Godavari",
+      "length": "1465 km",
+      "states": ["Maharashtra, Telangana, Andhra Pradesh, Chhattisgarh"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Krishna",
+      "length": "1400 km",
+      "states": ["Maharashtra, Karnataka, Telangana, Andhra Pradesh"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Narmada",
+      "length": "1312 km",
+      "states": ["Madhya Pradesh, Maharashtra, Gujarat"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Mahanadi",
+      "length": "890 km",
+      "states": ["Chhattisgarh, Odisha"],
+      "exam": "UPSC/SSC"
+    },
+    {
+      "title": "Kaveri",
+      "length": "800 km",
+      "states": ["Karnataka, Tamil Nadu"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Tapti",
+      "length": "724 km",
+      "states": ["Madhya Pradesh, Maharashtra, Gujarat"],
+      "exam": "UPSC/SSC"
+    },
+    {
+      "title": "Sutlej",
+      "length": "1450 km",
+      "states": ["Himachal Pradesh, Punjab"],
+      "exam": "UPSC/SSC"
+    },
+    {
+      "title": "Indus",
+      "length": "3180 km",
+      "states": ["Jammu & Kashmir, Ladakh"],
+      "exam": "UPSC/SSC/Defence"
+    },
+    {
+      "title": "Luni",
+      "length": "495 km",
+      "states": ["Rajasthan", "Gujarat"],
+      "exam": "UPSC/SSC (only river of Rajasthan desert)"
+    },
+    {
+      "title": "Sabarmati",
+      "length": "371 km",
+      "states": ["Rajasthan", "Gujarat"],
+      "exam": "SSC/UPSC (Ahmedabad river)"
+    },
+    {
+      "title": "Ghaggar-Hakra",
+      "length": "465 km",
+      "states": ["Haryana", "Rajasthan"],
+      "exam": "UPSC (Saraswati river)"
+    },
+    {
+      "title": "Betwa",
+      "length": "480 km",
+      "states": ["Madhya Pradesh", "UP"],
+      "exam": "UPSC/SSC (Rhine of MP)"
+    },
+    {
+      "title": "Chambal",
+      "length": "960 km",
+      "states": ["MP", "Rajasthan", "UP"],
+      "exam": "UPSC/SSC/Defence (dacoits river)"
+    },
+    {
+      "title": "Son",
+      "length": "784 km",
+      "states": ["MP", "UP", "Bihar"],
+      "exam": "UPSC/SSC (largest Ganga tributary)"
+    },
+    {
+      "title": "Kosi",
+      "length": "729 km",
+      "states": ["Bihar", "UP"],
+      "exam": "UPSC/SSC (Sorrow of Bihar)"
+    },
+    {
+      "title": "Damodar",
+      "length": "592 km",
+      "states": ["Jharkhand", "West Bengal"],
+      "exam": "UPSC/SSC (Sorrow of Bengal)"
+    },
+    {
+      "title": "Musi",
+      "length": "240 km",
+      "states": ["Telangana"],
+      "exam": "TSPSC/SSC (Hyderabad river)"
+    },
+    {
+      "title": "Tungabhadra",
+      "length": "531 km",
+      "states": ["Karnataka"],
+      "exam": "KPSC/UPSC"
+    },
+    {
+      "title": "Wardha-Wainganga",
+      "length": "1107 km",
+      "states": ["Maharashtra"],
+      "exam": "MPSC/UPSC"
+    },
+    {
+      "title": "Pennar (Penna)",
+      "length": "597 km",
+      "states": ["Andhra Pradesh", "Karnataka"],
+      "exam": "APPSC/SSC"
+    },
+    {
+      "title": "Mahananda",
+      "length": "360 km",
+      "states": ["West Bengal", "Bihar"],
+      "exam": "SSC/WBPSC"
+    },
+    {
+      "title": "Rupnarayan",
+      "length": "120 km",
+      "states": ["West Bengal"],
+      "exam": "WBPSC (Durgapur Barrage)"
+    },
+    {
+      "title": "Subarnarekha",
+      "length": "395 km",
+      "states": ["Jharkhand", "West Bengal", "Odisha"],
+      "exam": "UPSC/SSC"
+    },
+    {
+      "title": "Baitarani",
+      "length": "365 km",
+      "states": ["Odisha"],
+      "exam": "OPSC/SSC"
+    },
+    {
+      "title": "Rushikulya",
+      "length": "165 km",
+      "states": ["Odisha"],
+      "exam": "OPSC"
+    },
+    {
+      "title": "Indravati",
+      "length": "535 km",
+      "states": ["Chhattisgarh", "Odisha"],
+      "exam": "CGPSC/OPSC"
+    },
+    {
+      "title": "Hasdeo",
+      "length": "250 km",
+      "states": ["Chhattisgarh"],
+      "exam": "CGPSC"
+    },
+    {
+      "title": "Jhelum",
+      "length": "725 km",
+      "states": ["J&K"],
+      "exam": "UPSC/Defence (Wular Lake)"
+    },
+    {
+      "title": "Chenab",
+      "length": "960 km",
+      "states": ["J&K"],
+      "exam": "UPSC/Defence (Baglihar Dam)"
+    },
+    {
+      "title": "Ravi",
+      "length": "720 km",
+      "states": ["J&K", "Punjab"],
+      "exam": "UPSC/Defence (Ranjit Sagar Dam)"
+    },
+    {
+      "title": "Beas",
+      "length": "470 km",
+      "states": ["Himachal Pradesh", "Punjab"],
+      "exam": "HPPSC/UPSC (Pong Dam)"
+    },
+    {
+      "title": "Alaknanda",
+      "length": "190 km",
+      "states": ["Uttarakhand"],
+      "exam": "UKPSC/UPSC (Ganga origin)"
+    },
+    {
+      "title": "Bhagirathi",
+      "length": "205 km",
+      "states": ["Uttarakhand"],
+      "exam": "UKPSC/UPSC (Gangotri)"
+    },
+    {
+      "title": "Teesta",
+      "length": "414 km",
+      "states": ["Sikkim", "West Bengal"],
+      "exam": "UPSC/SSC (Teesta Barrage)"
+    },
+    {
+      "title": "Barak",
+      "length": "900 km",
+      "states": ["Assam", "Manipur"],
+      "exam": "UPSC/SSC (Brahmaputra tributary)"
+    }
+  ]
+}

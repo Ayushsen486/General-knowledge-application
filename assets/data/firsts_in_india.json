@@ -1,0 +1,71 @@
+{
+  "firsts_in_india": [
+    {
+      "category": "Male",
+      "items": [
+        {"title": "First mountaineer to climb the Mount Everest 10 times", "name": "Ang Rita Sherpa"},
+        {"title": "First Chairman of National Human Rights Commission", "name": "Ranganath Mishra"},
+        {"title": "First Chief Justice of India", "name": "Hiralal J Kania"},
+        {"title": "First Muslim President of Indian National Congress", "name": "Badruddin Tayyabji"},
+        {"title": "First Muslim President of India", "name": "Dr Zakir Hussain"},
+        {"title": "First Governor General of Free India", "name": "Lord Mountbatten"},
+        {"title": "First and last Indian to be Governor General of Free India", "name": "C Rajagopalachari"},
+        {"title": "First Indian to receive Bharat Ratna Award", "name": "Dr Radhakrishnan"},
+        {"title": "First Education Minister", "name": "Abdul Kalam Azad"},
+        {"title": "First person to receive Nobel Prize in Economics", "name": "Amartya Sen"},
+        {"title": "First Wax Statue of a Living Indian", "name": "Mahatma Gandhi at Madame Tussaud's in 1939"}
+      ]
+    },
+    {
+      "category": "Female",
+      "items": [
+        {"title": "First lady to become Miss World", "name": "Reita Faria"},
+        {"title": "First woman Judge in Supreme Court", "name": "Mrs Fatima Beevi"},
+        {"title": "First woman Governor of a State in free India", "name": "Mrs Sarojini Naidu"},
+        {"title": "First woman Prime Minister", "name": "Mrs Indira Gandhi"},
+        {"title": "First woman to climb Mount Everest", "name": "Bachendri Pal"},
+        {"title": "First woman to receive Ashoka Chakra", "name": "Nirja Bhanot"},
+        {"title": "First woman to receive Jnanpith Award", "name": "Ashapurna Devi"},
+        {"title": "First woman to receive Nobel Prize", "name": "Mother Teresa"},
+        {"title": "First woman Director General of Police", "name": "Kanchan Chaudhary Bhattacharya"},
+        {"title": "First woman Lieutenant General", "name": "Punieta Arora"}
+      ]
+    },
+    {
+      "category": "Miscellaneous",
+      "items": [
+        {"title": "Census", "name": "1872"},
+        {"title": "Regular decadal census", "name": "1881 onwards"},
+        {"title": "Newspaper", "name": "Bengal Gazette"},
+        {"title": "University", "name": "Nalanda University"},
+        {"title": "Defence University", "name": "Indian National Defence University, Gurgaon"},
+        {"title": "Bank", "name": "Bank of Hindustan"},
+        {"title": "Telephone in India", "name": "1851"},
+        {"title": "Telegraph line", "name": "Diamond Harbour to Calcutta"},
+        {"title": "First rail line", "name": "Mumbai to Thane"},
+        {"title": "First railway reservation", "name": "Mumbai-Pune"},
+        {"title": "First metro train", "name": "Kolkata Metro"},
+        {"title": "Marine National Park", "name": "Kutch"},
+        {"title": "National Park", "name": "Jim Corbett National Park"},
+        {"title": "Biosphere Reserve", "name": "Nilgiri"},
+        {"title": "First Stock Exchange", "name": "Bombay Stock Exchange"},
+        {"title": "Silent Film", "name": "Raja Harishchandra"},
+        {"title": "Talkie Movie", "name": "Alam Ara"},
+        {"title": "First Satellite", "name": "Aryabhata"},
+        {"title": "First time to implement Panchayati Raj", "name": "Nagaur (Rajasthan)"},
+        {"title": "First Indian in International Court of Justice", "name": "Dr Nagendra Singh"},
+        {"title": "First test tube baby", "name": "Harsha (Indira)"}
+      ]
+    }
+  ],
+  "superlatives_in_india": [
+    {"title": "The longest River", "name": "The Ganga (2640 km)"},
+    {"title": "The longest Canal", "name": "Indira Gandhi Canal or Rajasthan Canal (Rajasthan)"},
+    {"title": "The longest Dam", "name": "Hirakud Dam (Odisha)"},
+    {"title": "The largest Lake", "name": "Wular Lake (Jammu and Kashmir)"},
+    {"title": "The highest Dam", "name": "Tehri Dam on Bhagirathi River"},
+    {"title": "The highest Waterfall", "name": "Kunchikal (Karnataka)"},
+    {"title": "The State with longest Coastline (Guarat)", "name": "Gujarat"},
+    {"title": "The longest Sea Bridge", "name": "Bandra-Worli sea link"}
+  ]
+}

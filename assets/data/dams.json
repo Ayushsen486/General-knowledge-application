@@ -1,0 +1,204 @@
+{
+  "dams": [
+    {
+      "title": "Bhakra Nangal Dam (Sutlej)",
+      "state": "Himachal Pradesh"
+    },
+    {
+      "title": "Sardar Sarovar Dam (Narmada)",
+      "state": "Gujarat"
+    },
+    {
+      "title": "Tehri Dam (Bhagirathi)",
+      "state": "Uttarakhand"
+    },
+    {
+      "title": "Hirakud Dam (Mahanadi)",
+      "state": "Odisha"
+    },
+    {
+      "title": "Nagarjuna Sagar Dam (Krishna)",
+      "state": "Telangana"
+    },
+    {
+      "title": "Idukki Dam (Periyar)",
+      "state": "Kerala"
+    },
+    {
+      "title": "Krishna Raja Sagara Dam (Kaveri)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Mettur Dam (Kaveri)",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Rihand Dam (Rihand)",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "title": "Ukai Dam (Tapi)",
+      "state": "Gujarat"
+    },
+    {
+      "title": "Tungabhadra Dam (Tungabhadra)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Maithon Dam (Barakar)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Dholpur Dam (Chambal)",
+      "state": "Rajasthan"
+    },
+    {
+      "title": "Jayakwadi Dam (Godavari)",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Bhavanisagar Dam (Bhavani)",
+      "state": "Tamil Nadu"
+    },
+    {
+      "title": "Pochampad Dam (Godavari)",
+      "state": "Telangana"
+    },
+    {
+      "title": "Dhom Dam (Krishna)",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Koyna Dam (Koyna)",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Ranjit Sagar Dam (Ravi)",
+      "state": "Punjab"
+    },
+    {
+      "title": "Panchet Dam (Damodar)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Almatti Dam (Krishna)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Hasdeo Bango Dam (Hasdeo)",
+      "state": "Chhattisgarh"
+    },
+    {
+      "title": "Gandhi Sagar Dam (Chambal)",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Bargi Dam (Narmada)",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Ban Sagar Dam (Sone)",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Indira Sagar Dam (Narmada)",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Polavaram Dam (Godavari)",
+      "state": "Andhra Pradesh"
+    },
+    {
+      "title": "Mulla Periyar Dam (Periyar)",
+      "state": "Kerala"
+    },
+    {
+      "title": "Periyar Dam (Periyar)",
+      "state": "Kerala"
+    },
+    {
+      "title": "Chamera Dam (Chandra)",
+      "state": "Himachal Pradesh"
+    },
+    {
+      "title": "Kundala Dam (Kundala)",
+      "state": "Kerala"
+    },
+    {
+      "title": "Krishnarajasagara Dam (Kaveri)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Bansagar Dam (Sone)",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "title": "Malampuzha Dam (Bharathapuzha)",
+      "state": "Kerala"
+    },
+    {
+      "title": "Dantiwada Dam (Banas)",
+      "state": "Gujarat"
+    },
+    {
+      "title": "Ukai Dam (Tapi)",
+      "state": "Gujarat"
+    },
+    {
+      "title": "Kadana Dam (Mahi)",
+      "state": "Gujarat"
+    },
+    {
+      "title": "Supa Dam (Varahi)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Kundalahalli Dam (Arkavathy)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Hemavathi Dam (Hemavati)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Shivanasamudra Dam (Kaveri)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Linganamakki Dam (Sharavati)",
+      "state": "Karnataka"
+    },
+    {
+      "title": "Chandil Dam (Swarnrekha)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Getalsud Dam (Subarnarekha)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Tenughat Dam (Damodar)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Konar Dam (Konar)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Tilaiya Dam (Barakar)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Mayurakshi Dam (Mayurakshi)",
+      "state": "Jharkhand"
+    },
+    {
+      "title": "Hatnur Dam (Tapi)",
+      "state": "Maharashtra"
+    },
+    {
+      "title": "Yeldari Dam (Purna)",
+      "state": "Maharashtra"
+    }
+  ]
+}
