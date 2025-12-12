@@ -7,11 +7,9 @@ import 'package:pk_to_gk/Screens/books_authors.dart';
 import 'package:pk_to_gk/Screens/dams_screen.dart';
 import 'package:pk_to_gk/Screens/dance_screen.dart';
 //import 'package:pk_to_gk/Screens/first%20in%20india.dart';
-import 'package:pk_to_gk/Screens/firsts_superlatives_india.dart';
 import 'package:pk_to_gk/Screens/heritage_sites.dart';
 import 'package:pk_to_gk/Screens/highwaysNHAI.dart';
 import 'package:pk_to_gk/Screens/important_day_screen.dart';
-import 'package:pk_to_gk/Screens/indianhistory.dart';
 import 'package:pk_to_gk/Screens/maths_formula.dart';
 import 'package:pk_to_gk/Screens/mountains.dart';
 import 'package:pk_to_gk/Screens/power_plants_screen.dart';
@@ -57,7 +55,7 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
     {"title": "Dance Forms", "icon": Icons.music_note_outlined, "screen": DanceScreen(), "color": Color(0xFF00CEC9)},
     {"title": "Tiger Reserves", "icon": Icons.pets_outlined, "screen": TigerReservesScreen(), "color": Color(0xFF55EFC4)},
     {"title": "National Games", "icon": Icons.sports_soccer_outlined, "screen": NationalGamesScreen(), "color": Color(0xFFFF6B6B)},
-     {"title": "Indian History", "icon": Icons.history_edu, "screen": IndianHistoryScreen(), "color": Color(0xFF6C5CE7)},
+     //{"title": "Indian History", "icon": Icons.history_edu, "screen": IndianHistoryScreen(), "color": Color(0xFF6C5CE7)},
 
   ];
 

@@ -11,6 +11,10 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.6
 
+  # Firebase dependencies
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1   # for email/password login
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -20,11 +24,6 @@ flutter_icons:
   android: true
   ios: true
   image_path: "assets/icon/app_icon.png"
-  # Optional adaptive icon (Android). Either use color or image files:
-  # adaptive_icon_background: "assets/icon/background.png"
-  # adaptive_icon_foreground: "assets/icon/foreground.png"
-  # Or use a color for background (hex):
-  # adaptive_icon_background: "#ffffff"
 
 flutter:
   uses-material-design: true

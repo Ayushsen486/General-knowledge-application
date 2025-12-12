@@ -1,3 +1,10 @@
+// android/build.gradle.kts
+
+plugins {
+    id("com.android.application")  apply false   // existing line
+    id("com.google.gms.google-services")  apply false  // <-- ADD
+}
+
 allprojects {
     repositories {
         google()
